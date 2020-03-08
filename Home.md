@@ -24,10 +24,3 @@ ajiwai-engine
 │   └── brands_scr.py
 └── serviceAccount.json
 ```
-
-
-
-### メモ
-* 
-* 現状DAOとDemainObjectが一緒なのでDAOを切っていない
-
